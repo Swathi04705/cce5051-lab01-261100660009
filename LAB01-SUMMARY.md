@@ -62,7 +62,6 @@ hint: have locally. This is usually caused by another repository pushing
 hint: to the same ref. You may want to first integrate the remote changes.
 
 **The conflict as Git left it in `events.py` (with the marker lines):**
-
 <<<<<<< HEAD
     ("Thu", "Placement talk"),
 =======
