@@ -103,15 +103,21 @@ I replied to the review comment and resolved the conversation.
 
 **`git show v1.0.0 --stat` (first 12 lines are enough):**
 
-```text
-TODO
-```
+tag v1.0.0
+Tagger: Swathi Shenoy <swathishenoy004@gmail.com>
+Date: Fri Dec 11 22:13:15 2026 +0530
+
+Release 1.0.0
+
+commit e25524c607d67622a0cc1b9176147c8db18c53cc (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD)
 
 **Which workflow did this repository follow today: trunk-based development, GitHub flow or GitFlow? Give two facts from your history that show it.**
-TODO
+-I followed GitHub Flow, a simple form of trunk-based development.
+-I used main as the long-lived branch and created a short-lived feature branch named feature/count.
+-I merged the feature branch into main through a pull request after reviewing and updating the code. I then created the v1.0.0 release tag on main.
 
 **A team ships a desktop app once every three months, and shops keep using old versions for a year. Which workflow would you choose for them, and why?**
-TODO
+-I would choose GitHub Flow if the team maintains one actively developed version of the desktop application. It supports short-lived branches, code reviews through pull requests, and frequent integration into main. If the team needs to maintain multiple supported versions, GitFlow could be more suitable because it provides separate release branches.
 
 ## Step 6 · Self-check
 
