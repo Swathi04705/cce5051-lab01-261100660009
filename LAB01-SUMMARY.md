@@ -37,10 +37,10 @@ git diff --staged compares the staged changes with the last commit. It shows the
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` | Refused – invalid Conventional Commit format |
+| `Feat: add an event` | Refused – type must be lowercase |
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` | Refused – 97 characters, exceeds 72-character limit |
+| `fix(events): sort events by day` | Accepted – valid format and length |
 
 **`git ls-files -s .githooks`:**
 
