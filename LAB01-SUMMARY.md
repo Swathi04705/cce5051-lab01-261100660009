@@ -84,15 +84,21 @@ The push was rejected because the remote repository contained a commit from my t
 
 ## Step 4 · A pull request
 
-**Link to your merged pull request:** TODO
+**Link to your merged pull request:** https://github.com/Swathi04705/cce5051-lab01-261100660009/pull/1
 
-**Who reviewed it, and what did they ask for?** TODO
+**Who reviewed it, and what did they ask for?** 
+I reviewed my own pull request because I was working alone. I added a review comment asking for a docstring explaining what the count() function returns. I then added the docstring:"""Return the number of events."""
+I replied to the review comment and resolved the conversation.
 
 **`git log --oneline --graph -5` on main after `git pull`:**
 
-```text
-TODO
-```
+*   6d0eea5 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from Swathi04705/feature/count
+|\
+| * d439264 docs(events): explain what count returns
+| * 94c4d7c feat(events): show how many events there are
+|/
+* 21bb2f7 Update LAB01-SUMMARY.md
+*   5cb95ad Merge branch 'main' of https://github.com/Swathi04705/cce5051-lab01-261100660009
 
 ## Step 5 · A release, and which workflow you used
 
