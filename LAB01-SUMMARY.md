@@ -117,7 +117,7 @@ commit e25524c607d67622a0cc1b9176147c8db18c53cc (HEAD -> main, tag: v1.0.0, orig
 -I merged the feature branch into main through a pull request after reviewing and updating the code. I then created the v1.0.0 release tag on main.
 
 **A team ships a desktop app once every three months, and shops keep using old versions for a year. Which workflow would you choose for them, and why?**
--I would choose GitHub Flow if the team maintains one actively developed version of the desktop application. It supports short-lived branches, code reviews through pull requests, and frequent integration into main. If the team needs to maintain multiple supported versions, GitFlow could be more suitable because it provides separate release branches.
+-I would choose GitFlow because the desktop app is released every three months, and shops continue using older versions for a year. GitFlow supports separate release branches, making it easier to maintain and provide updates for multiple versions while new development continues.
 
 ## Step 6 · Self-check
 
@@ -129,20 +129,6 @@ TODO
 
 ---
 
-## If you finished early (optional)
-
-<!-- Delete this section if you did not do it. -->
-
-**Stretch A · main is protected. The error a direct `git push` to main printed:**
-
-```text
-TODO
-```
-
-**Stretch B · the commit `git revert` made, and why revert suits a branch others already pulled:**
-TODO
 
 ## Use of AI tools
-
-<!-- Say which tool you used and for what, or write "None". -->
-TODO
+ChatGPT was used for step-by-step guidance on Git commands, understanding Git concepts, troubleshooting errors, resolving merge conflicts, and preparing the lab summary.
