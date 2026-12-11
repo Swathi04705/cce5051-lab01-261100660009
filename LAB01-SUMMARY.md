@@ -55,24 +55,32 @@ Git hooks are not automatically activated when a teammate clones a repository be
 
 **The error `git push` printed when it was rejected:**
 
-```text
-TODO
-```
+! [rejected] main -> main (fetch first)
+error: failed to push some refs
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes.
 
 **The conflict as Git left it in `events.py` (with the marker lines):**
 
-```text
-TODO
-```
+<<<<<<< HEAD
+    ("Thu", "Placement talk"),
+=======
+    ("Wed", "Placement talk, 10 am, Room 101"),
+>>>>>>> b98f1e83c70e8044fc69299480dd4aedd9a29e32
 
 **`git log --oneline --graph -5` after you pushed the merge:**
 
-```text
-TODO
-```
+*   5cb95ad (HEAD -> main, origin/main, origin/HEAD) Merge branch 'main' of https://github.com/Swathi04705/cce5051-lab01-261100660009
+|\
+| * b98f1e8 feat(events): add time and room for the placement talk
+| * 7cf0e3c Update LAB01-SUMMARY.md
+| * 442836d Update LAB01-SUMMARY.md
+| * 74a7d17 Update LAB01-SUMMARY.md
 
 **In your own words: why was your push rejected, and why did `git pull` stop with a conflict instead of merging on its own?**
-TODO
+
+The push was rejected because the remote repository contained a commit from my teammate that was not present in my local branch. During git pull, Git found that both branches had modified the same line in events.py differently. Since Git could not automatically decide which change to keep, it stopped with a merge conflict. I resolved it manually by combining both changes into Thursday's placement talk with the time (10 am) and room (Room 101).
 
 ## Step 4 · A pull request
 
