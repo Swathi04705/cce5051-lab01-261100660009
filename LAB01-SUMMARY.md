@@ -37,19 +37,19 @@ git diff --staged compares the staged changes with the last commit. It shows the
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` | Refused – invalid Conventional Commit format |
+| `Feat: add an event` | Refused – type must be lowercase |
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` | Refused – 97 characters, exceeds 72-character limit |
+| `fix(events): sort events by day` | Accepted – valid format and length |
 
 **`git ls-files -s .githooks`:**
 
-```text
-TODO
-```
+100755 1e70b3029102c60c89f484dfe6c82529881b99f9 0 .githooks/commit-msg
+100755 a579e755fe43c7d890ba6e888ed643473e7fe1bd 0 .githooks/pre-commit
 
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
-TODO
+
+Git hooks are not automatically activated when a teammate clones a repository because the core.hooksPath setting is stored in the local .git/config file and is not shared through GitHub. They need to run git config core.hooksPath .githooks once to activate the shared hooks.
 
 ## Step 3 · A teammate pushes first
 
