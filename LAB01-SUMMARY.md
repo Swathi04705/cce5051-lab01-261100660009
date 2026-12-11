@@ -124,7 +124,7 @@ commit e25524c607d67622a0cc1b9176147c8db18c53cc (HEAD -> main, tag: v1.0.0, orig
 **Output of `./scripts/check.sh all`:**
 
 ```text
-TODO
+Pending final verification
 ```
 
 ---
