@@ -19,12 +19,17 @@ How to fill this in
 
 **`git log --oneline` after step 1:**
 
-```text
-TODO
-```
+075a2b3 Merge branch 'main' of https://github.com/Swathi04705/cce5051-lab01-261100660009
+8e44228 Update LAB01-SUMMARY.md
+3c468d6 chore: ignore env files
+41e92e0 feat(events): add the open source sprint
+7bd279c fix(events): correct the hackathon title
+798da88 Initial commit
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+git diff compares the changes in the working directory with the staging area. It shows changes that have not been staged yet.
+
+git diff --staged compares the staged changes with the last commit. It shows the changes that are ready to be committed.
 
 ## Step 2 · A commit hook the whole team shares
 
