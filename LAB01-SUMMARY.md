@@ -44,9 +44,8 @@ git diff --staged compares the staged changes with the last commit. It shows the
 
 **`git ls-files -s .githooks`:**
 
-```text
-TODO
-```
+100755 1e70b3029102c60c89f484dfe6c82529881b99f9 0 .githooks/commit-msg
+100755 a579e755fe43c7d890ba6e888ed643473e7fe1bd 0 .githooks/pre-commit
 
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
 TODO
